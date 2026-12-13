@@ -22,7 +22,7 @@ pip install --no-deps dgl -f https://data.dgl.ai/wheels/torch-2.4/cu121/repo.htm
 
 ## Folder Structure
 
-Please run these files directly to reproduce our results:
+Please run these files directly (no cmd args) to reproduce our results:
 
 - Folder `het/`:
   - Run `actor.py`, `squiF.py`, `chamF.py`, `mine.py`

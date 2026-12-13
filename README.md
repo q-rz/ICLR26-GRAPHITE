@@ -14,4 +14,25 @@ Graph homophily booster: Reimagining the role of discrete features in heterophil
 
 ![Illustration of GRAPHITE](https://github.com/q-rz/ICLR26-GRAPHITE/raw/main/figures/fig-illust.svg)
 
-Under construction ...
+## Installation
+
+```sh
+pip install --no-deps dgl -f https://data.dgl.ai/wheels/torch-2.4/cu121/repo.html
+```
+
+## Folder Structure
+
+Please run these files directly to reproduce our results:
+
+- Folder `het/`:
+  - Run `actor.py`, `squiF.py`, `chamF.py`, `mine.py`
+  - Het datasets and splits are provided in folder `data/`
+- Folder `hom/`:
+  - Run `cora.py` and `citeseer.py`
+  - Hom datasets are not in this repo and will be downloaded from DGL upon execution
+  - Only splits are provided in folder `data/`
+- Note: The same-name scripts in these two folders may have different code due to our modification
+
+## Acknowledgements
+
+- Our code is modified from https://github.com/yandex-research/heterophilous-graphs/
